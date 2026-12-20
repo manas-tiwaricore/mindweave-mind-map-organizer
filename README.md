@@ -1,5 +1,9 @@
 # MindWeave — Mind-Map Text Organizer
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat-square&logo=vercel)](https://mindweave-mind-map-organizer.vercel.app)
+
+**[Open Live App →](https://mindweave-mind-map-organizer.vercel.app)**
+
 MindWeave helps students turn messy, unstructured brainstorm lists into clean, interactive mind maps paired with a synchronized indented-tree view. Powered by **Google AI Studio (Gemini)** and built with **Next.js App Router**, **TypeScript**, and **Tailwind CSS**.
 
 ## Features
@@ -116,3 +120,10 @@ npm run start
 - Validates brainstorm text length (5–15,000 characters) and central topic length on both client and server (`zod`).
 - Uses Gemini structured JSON schema output (`responseMimeType: "application/json"`) and validates the returned hierarchy before rendering.
 - Returns clear HTTP responses for missing API keys (`503`), invalid API keys (`401`), rate limits (`429`), and malformed AI responses (`502`).
+
+## Deployment
+
+Deployed on **Vercel** with automatic deployments from the `main` branch:
+
+- **Production URL:** [https://mindweave-mind-map-organizer.vercel.app](https://mindweave-mind-map-organizer.vercel.app)
+- **Required Environment Variables:** `GEMINI_API_KEY` (secret) and optional `GEMINI_MODEL` (defaults to `gemini-3.5-flash-lite`) configured in Vercel Project Settings.
