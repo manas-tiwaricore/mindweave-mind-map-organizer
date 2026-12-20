@@ -109,7 +109,7 @@ export async function POST(request: NextRequest) {
   const { rawText, centralTopic } = parsed.data;
   const modeParam = request.nextUrl.searchParams.get("mode");
   const apiKey = process.env.GEMINI_API_KEY;
-  const model = process.env.GEMINI_MODEL?.trim() || "gemini-2.5-flash";
+  const model = process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite";
 
   // Explicit local preview mode (only when user requests non-AI fallback preview)
   if (modeParam === "local") {

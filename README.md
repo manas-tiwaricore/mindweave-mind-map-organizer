@@ -84,13 +84,13 @@ cp .env.example .env.local
 
 ```env
 GEMINI_API_KEY=your_google_ai_studio_api_key_here
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
 | Variable | Required | Default | Description |
 | --- | --- | --- | --- |
 | `GEMINI_API_KEY` | Yes (for AI mode) | — | Server-side API key from Google AI Studio. Never exposed to the browser. |
-| `GEMINI_MODEL` | No | `gemini-2.5-flash` | Gemini model used for structured mind-map generation. |
+| `GEMINI_MODEL` | No | `gemini-3.5-flash-lite` | Gemini model used for structured mind-map generation. |
 
 > **Security note:** `.env.local` is ignored by `.gitignore`. Never commit real API keys or tokens to version control.
 

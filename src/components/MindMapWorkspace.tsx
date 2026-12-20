@@ -49,7 +49,7 @@ export function MindMapWorkspace() {
   const [source, setSource] = useState<OrganizerSource>("sample");
 
   const [aiConfigured, setAiConfigured] = useState<boolean | null>(null);
-  const [modelName, setModelName] = useState("gemini-2.5-flash");
+  const [modelName, setModelName] = useState("gemini-3.5-flash-lite");
 
   const [layoutMode, setLayoutMode] = useState<LayoutMode>("balanced");
   const [showTreePanel, setShowTreePanel] = useState(true);
